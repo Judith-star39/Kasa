@@ -11,7 +11,7 @@ export default function Logement() {
   const [notFound, setNotFound] = useState(false); 
 
   useEffect(() => {
-    fetch("/data.json")
+    fetch(`${import.meta.env.BASE_URL}/data.json`)
       .then((res) => res.json())
       .then((data) => {
         const found = data.find((item) => item.id === id);
